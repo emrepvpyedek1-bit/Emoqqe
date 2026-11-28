@@ -7,10 +7,12 @@ python make_manifest.py --base https://raw.githubusercontent.com/emrepvpyedek1-b
 if errorlevel 1 goto :hata
 
 echo [2/3] Degisiklikler hazirlaniyor...
+git config http.postBuffer 524288000
 git add -A
 git commit -m "guncelleme"
 
 echo [3/3] GitHub'a yukleniyor. Giris penceresi acilirsa tarayicidan onayla...
+git fetch origin
 git push
 if not errorlevel 1 goto :pushok
 
