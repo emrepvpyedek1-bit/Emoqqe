@@ -269,6 +269,12 @@
       "sha256": "a58e55dce98a3bd67606d7c35be4b29cf150d81bbf531498bdb14fb6f33ee27b"
     },
     {
+      "path": "mods/voicechat-neoforge-2.6.27+26.3 (1).jar",
+      "url": "https://raw.githubusercontent.com/emrepvpyedek1-bit/Emoqqe/main/content/mods/voicechat-neoforge-2.6.27%2B26.3%20%281%29.jar",
+      "size": 4939338,
+      "sha256": "c9e8f94880751c5b7bd187b5a63cec721c13b0e0e1a783a9442deee028f6cd4a"
+    },
+    {
       "path": "mods/voicemessages-neoforge-1.0.14-26.3.jar",
       "url": "https://raw.githubusercontent.com/emrepvpyedek1-bit/Emoqqe/main/content/mods/voicemessages-neoforge-1.0.14-26.3.jar",
       "size": 135011,
