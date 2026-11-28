@@ -1,0 +1,9 @@
+{
+  "launcher_name": "HordeSMP",
+  "minecraft_version": "26.3",
+  "neoforge_version": "26.3.0.100",
+  "server_ip": "play.farm4craft.com",
+  "default_ram_gb": 4,
+  "language": "tr_tr",
+  "manifest_url": ""
+}

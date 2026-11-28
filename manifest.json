@@ -1,0 +1,446 @@
+{
+  "managed_dirs": [
+    "mods",
+    "resourcepacks"
+  ],
+  "files": [
+    {
+      "path": "mods/AmbientSounds_NEOFORGE_v6.3.11_mc26.3.jar",
+      "url": "https://raw.githubusercontent.com/emrepvpyedek1-bit/Emoqqe/main/content/mods/AmbientSounds_NEOFORGE_v6.3.11_mc26.3.jar",
+      "size": 84817294,
+      "sha256": "a49c67677aa5964ea5afbfb7613bbc8e01743399560f7b6d405cd2794d43d48d"
+    },
+    {
+      "path": "mods/camerapture-1.10.15+mc26.3.jar",
+      "url": "https://raw.githubusercontent.com/emrepvpyedek1-bit/Emoqqe/main/content/mods/camerapture-1.10.15%2Bmc26.3.jar",
+      "size": 2435261,
+      "sha256": "40692f681a601f7597fae48a6874bcf2109c0e49bffadf037cb1a5784496db24"
+    },
+    {
+      "path": "mods/cinematic_respawn-26.3-neoforge-1.4.3.jar",
+      "url": "https://raw.githubusercontent.com/emrepvpyedek1-bit/Emoqqe/main/content/mods/cinematic_respawn-26.3-neoforge-1.4.3.jar",
+      "size": 38745,
+      "sha256": "d8ff3ec21c185a6416e171a89b5ada2a007a028e7ec13612d9f079533fe8e866"
+    },
+    {
+      "path": "mods/cloth-config-neoforge-26.3.159.jar",
+      "url": "https://raw.githubusercontent.com/emrepvpyedek1-bit/Emoqqe/main/content/mods/cloth-config-neoforge-26.3.159.jar",
+      "size": 1135657,
+      "sha256": "24adcf323c6a439226aced11d2cd4f8e6e629b82de6f1c7d71a7b9ba37ebf81d"
+    },
+    {
+      "path": "mods/create-adapted-26.3-1.31-public-external-assets.jar",
+      "url": "https://raw.githubusercontent.com/emrepvpyedek1-bit/Emoqqe/main/content/mods/create-adapted-26.3-1.31-public-external-assets.jar",
+      "size": 11873324,
+      "sha256": "4e8684618edeedae5dbfbe5ec8ba05d57c8c251cb34beb69160f53cbd97b4099"
+    },
+    {
+      "path": "mods/CreativeCore_NEOFORGE_v2.14.25_mc26.3.jar",
+      "url": "https://raw.githubusercontent.com/emrepvpyedek1-bit/Emoqqe/main/content/mods/CreativeCore_NEOFORGE_v2.14.25_mc26.3.jar",
+      "size": 1370613,
+      "sha256": "4883dd58b7cee442d305ef1cd532c8b8fb80b5761dd0a3b472b2820820e7e900"
+    },
+    {
+      "path": "mods/Eating-Animation-Fork-NeoForge-26.3+5.2.0.jar",
+      "url": "https://raw.githubusercontent.com/emrepvpyedek1-bit/Emoqqe/main/content/mods/Eating-Animation-Fork-NeoForge-26.3%2B5.2.0.jar",
+      "size": 1058922,
+      "sha256": "e51d24ab14477248e998e05cf836f46be6d7b6eb0acb89838223840d5b4c858b"
+    },
+    {
+      "path": "mods/emotecraft-borrow-their-emote-1.0.2-26.3-neoforge.jar",
+      "url": "https://raw.githubusercontent.com/emrepvpyedek1-bit/Emoqqe/main/content/mods/emotecraft-borrow-their-emote-1.0.2-26.3-neoforge.jar",
+      "size": 306746,
+      "sha256": "e3732bac918904061a0aaa03f71601bd77122d5999cc300b1ddc3e8627c3d1b0"
+    },
+    {
+      "path": "mods/emotecraft-for-MC26.3-3.5.0-b.build.179.jar",
+      "url": "https://raw.githubusercontent.com/emrepvpyedek1-bit/Emoqqe/main/content/mods/emotecraft-for-MC26.3-3.5.0-b.build.179.jar",
+      "size": 2246411,
+      "sha256": "46e281d928c9806c06b73eb4185a185ff085a8dfa42c974c98b4251f7b12c8c8"
+    },
+    {
+      "path": "mods/entity_texture_features-7.2.7-26.3-neoforge.jar",
+      "url": "https://raw.githubusercontent.com/emrepvpyedek1-bit/Emoqqe/main/content/mods/entity_texture_features-7.2.7-26.3-neoforge.jar",
+      "size": 798826,
+      "sha256": "bba2e8764cc0d7463ea70c187ab1d3b2679a6f4331863d16f839cf5ad175fec6"
+    },
+    {
+      "path": "mods/entityculling-neoforge-1.12.1-mc26.3.jar",
+      "url": "https://raw.githubusercontent.com/emrepvpyedek1-bit/Emoqqe/main/content/mods/entityculling-neoforge-1.12.1-mc26.3.jar",
+      "size": 1511988,
+      "sha256": "054b156acd78b8cb257874b89f35cb8503b10a79f8eccfb223a4df4b233bc4be"
+    },
+    {
+      "path": "mods/ferritecore-9.0.0-neoforge.jar",
+      "url": "https://raw.githubusercontent.com/emrepvpyedek1-bit/Emoqqe/main/content/mods/ferritecore-9.0.0-neoforge.jar",
+      "size": 71947,
+      "sha256": "a3292dadb1caf7ad220d3a4b68abff2ad58592ddd372160f9cf66c57d159b539"
+    },
+    {
+      "path": "mods/firelight-neoforge-1.0.3-mc26.3.jar",
+      "url": "https://raw.githubusercontent.com/emrepvpyedek1-bit/Emoqqe/main/content/mods/firelight-neoforge-1.0.3-mc26.3.jar",
+      "size": 81686,
+      "sha256": "4b2f8797242d3b7102ff6465a2fdebaf58bcea7b1b5042f5eff8bc1c19e32955"
+    },
+    {
+      "path": "mods/gazebo-neoforge-2.2.1+26.3.jar",
+      "url": "https://raw.githubusercontent.com/emrepvpyedek1-bit/Emoqqe/main/content/mods/gazebo-neoforge-2.2.1%2B26.3.jar",
+      "size": 112349,
+      "sha256": "e4b368ec796491375ca131bdb8922f22a7c1df544825dce9b88ed5bf6cb421d0"
+    },
+    {
+      "path": "mods/haze-neoforge-1.1.0+mc26.3.jar",
+      "url": "https://raw.githubusercontent.com/emrepvpyedek1-bit/Emoqqe/main/content/mods/haze-neoforge-1.1.0%2Bmc26.3.jar",
+      "size": 97471,
+      "sha256": "219f684158338c4dd257ea738dde2ff37dc77009a6538b92882408c1a3765793"
+    },
+    {
+      "path": "mods/Iceberg-26.3-neoforge-1.4.3.2.jar",
+      "url": "https://raw.githubusercontent.com/emrepvpyedek1-bit/Emoqqe/main/content/mods/Iceberg-26.3-neoforge-1.4.3.2.jar",
+      "size": 165630,
+      "sha256": "dc5ffd20a2dc1f582c21ecd48f117a68677dbcb7afb554bbcfbd1c1916d6a98c"
+    },
+    {
+      "path": "mods/immersive_armors-1.8.3+26.3-neoforge.jar",
+      "url": "https://raw.githubusercontent.com/emrepvpyedek1-bit/Emoqqe/main/content/mods/immersive_armors-1.8.3%2B26.3-neoforge.jar",
+      "size": 1281177,
+      "sha256": "8dd38cc13ae4278150dd2063aea714d543b72af44cd4f9cce6a5773134098b8b"
+    },
+    {
+      "path": "mods/jei-26.3-neoforge-31.14.0.72.jar",
+      "url": "https://raw.githubusercontent.com/emrepvpyedek1-bit/Emoqqe/main/content/mods/jei-26.3-neoforge-31.14.0.72.jar",
+      "size": 2403531,
+      "sha256": "e57c6136045fc6442a1925fb3bc3cc504dee86d660dc909aed6d9112140c37a7"
+    },
+    {
+      "path": "mods/ji-afk-cinematic-neoforge-26.3-2.4.0-beta.1.1.jar",
+      "url": "https://raw.githubusercontent.com/emrepvpyedek1-bit/Emoqqe/main/content/mods/ji-afk-cinematic-neoforge-26.3-2.4.0-beta.1.1.jar",
+      "size": 657493,
+      "sha256": "d64c5854bec8c110e5bb174ca9237ea2f62a601ad49d41f7b8f522cf9fda785c"
+    },
+    {
+      "path": "mods/KotlinLangForge-2.19.0-k2.4.21-3.1+neoforge.jar",
+      "url": "https://raw.githubusercontent.com/emrepvpyedek1-bit/Emoqqe/main/content/mods/KotlinLangForge-2.19.0-k2.4.21-3.1%2Bneoforge.jar",
+      "size": 8243413,
+      "sha256": "d6936f2b3bf2769d29a6bfb77a87251f92a1f13057481c7acf0da716ecc207d7"
+    },
+    {
+      "path": "mods/LegendaryTooltips-26.3-neoforge-1.6.3.jar",
+      "url": "https://raw.githubusercontent.com/emrepvpyedek1-bit/Emoqqe/main/content/mods/LegendaryTooltips-26.3-neoforge-1.6.3.jar",
+      "size": 63346,
+      "sha256": "2065b9a81c2a73b24829cedb9aab3887a0de7c271b133de857b3c0fe77f2ec2b"
+    },
+    {
+      "path": "mods/lithium-neoforge-0.26.3+mc26.3.jar",
+      "url": "https://raw.githubusercontent.com/emrepvpyedek1-bit/Emoqqe/main/content/mods/lithium-neoforge-0.26.3%2Bmc26.3.jar",
+      "size": 908506,
+      "sha256": "03eae4f0908f1ff9705143e54efbe92b4da4634b0a0f601fa86b7f3bd704dda4"
+    },
+    {
+      "path": "mods/mcw-stairs-1.0.2-mc26.3neoforge.jar",
+      "url": "https://raw.githubusercontent.com/emrepvpyedek1-bit/Emoqqe/main/content/mods/mcw-stairs-1.0.2-mc26.3neoforge.jar",
+      "size": 570249,
+      "sha256": "62d42cb625952b06e6a28674aa74bab1bce7a65eb3faa3b2d6466cf8afd30f44"
+    },
+    {
+      "path": "mods/mezz_config-26.3-neoforge-0.7.1-standalone.jar",
+      "url": "https://raw.githubusercontent.com/emrepvpyedek1-bit/Emoqqe/main/content/mods/mezz_config-26.3-neoforge-0.7.1-standalone.jar",
+      "size": 347265,
+      "sha256": "d4bd20b9424859bd11f4e7c3f6a46a5060b104ae732fdb2f6b2492ace0fbecc4"
+    },
+    {
+      "path": "mods/MoogsStructureLib-neoforge-26.3-3.4.2.jar",
+      "url": "https://raw.githubusercontent.com/emrepvpyedek1-bit/Emoqqe/main/content/mods/MoogsStructureLib-neoforge-26.3-3.4.2.jar",
+      "size": 1098684,
+      "sha256": "bceee45c2cb518aacab91357136a2393335d27ba53454a9ff45a48fcf2006712"
+    },
+    {
+      "path": "mods/MoogsVoyagerStructures-universal-1.21-5.1.3.jar",
+      "url": "https://raw.githubusercontent.com/emrepvpyedek1-bit/Emoqqe/main/content/mods/MoogsVoyagerStructures-universal-1.21-5.1.3.jar",
+      "size": 2234287,
+      "sha256": "07dba4e4d81bd342bf5000be19da1e5132a242d6c591da46e6d2e73aeebe5103"
+    },
+    {
+      "path": "mods/MossyLib-1.6.0+26.3+neoforge (1).jar",
+      "url": "https://raw.githubusercontent.com/emrepvpyedek1-bit/Emoqqe/main/content/mods/MossyLib-1.6.0%2B26.3%2Bneoforge%20%281%29.jar",
+      "size": 181933,
+      "sha256": "eaa4e1aaa32b264f73ffc2049392b029f2e68729db8e045e7900e8b90d653f4c"
+    },
+    {
+      "path": "mods/naturalist-2.0.7-neoforge-26.3.jar",
+      "url": "https://raw.githubusercontent.com/emrepvpyedek1-bit/Emoqqe/main/content/mods/naturalist-2.0.7-neoforge-26.3.jar",
+      "size": 11420739,
+      "sha256": "f85d8823002483a9d2822d2fd9f3cb880809d4c2eabf1cf19e24d6a14e2874e9"
+    },
+    {
+      "path": "mods/PaginatedAdvancements-2.9.0+26.3-neoforge.jar",
+      "url": "https://raw.githubusercontent.com/emrepvpyedek1-bit/Emoqqe/main/content/mods/PaginatedAdvancements-2.9.0%2B26.3-neoforge.jar",
+      "size": 81957,
+      "sha256": "6aba3187c3f15b6ddc96ad1ccd15d8f532b0e44818f880d4e7b71f4d117f7560"
+    },
+    {
+      "path": "mods/PlayerAnimationLibMerged-1.2.9+mc.26.3.jar",
+      "url": "https://raw.githubusercontent.com/emrepvpyedek1-bit/Emoqqe/main/content/mods/PlayerAnimationLibMerged-1.2.9%2Bmc.26.3.jar",
+      "size": 411384,
+      "sha256": "4e9e78a1607223342566978b9c3522172879d1aa08412a6c3072468a60c57035"
+    },
+    {
+      "path": "mods/polytone-26.3-6.8.7-neoforge.jar",
+      "url": "https://raw.githubusercontent.com/emrepvpyedek1-bit/Emoqqe/main/content/mods/polytone-26.3-6.8.7-neoforge.jar",
+      "size": 1679663,
+      "sha256": "14762f431a9bc4b76aac332cbaebf78703c2543dfef028e9e6f154a11d23beec"
+    },
+    {
+      "path": "mods/Prism-26.3-neoforge-1.1.3.jar",
+      "url": "https://raw.githubusercontent.com/emrepvpyedek1-bit/Emoqqe/main/content/mods/Prism-26.3-neoforge-1.1.3.jar",
+      "size": 61255,
+      "sha256": "adab5bbda1147163c09b66732f3575bff0a943ee4e1e74655c2fdc7d69c614a6"
+    },
+    {
+      "path": "mods/punchy-3.2b-neoforge-26.3.jar",
+      "url": "https://raw.githubusercontent.com/emrepvpyedek1-bit/Emoqqe/main/content/mods/punchy-3.2b-neoforge-26.3.jar",
+      "size": 5097275,
+      "sha256": "e306fb33eda46f1190c88711508cd00c513ad18d709c9df172af86097f84005f"
+    },
+    {
+      "path": "mods/scenecraft-neoforge-26.3-1.1.1.jar",
+      "url": "https://raw.githubusercontent.com/emrepvpyedek1-bit/Emoqqe/main/content/mods/scenecraft-neoforge-26.3-1.1.1.jar",
+      "size": 3852430,
+      "sha256": "55ca118cd8a84aac6efe1709d8f3e0b0fd982935639ea6a51bd16a588d8ea16b"
+    },
+    {
+      "path": "mods/sodium-neoforge-0.9.3-beta.4+mc26.3.jar",
+      "url": "https://raw.githubusercontent.com/emrepvpyedek1-bit/Emoqqe/main/content/mods/sodium-neoforge-0.9.3-beta.4%2Bmc26.3.jar",
+      "size": 1210614,
+      "sha256": "de6866b635337bd28ad376592db785e84e542037af8f888b5b59dbd6c85fc142"
+    },
+    {
+      "path": "mods/sound-physics-remastered-neoforge-1.5.2+26.3.jar",
+      "url": "https://raw.githubusercontent.com/emrepvpyedek1-bit/Emoqqe/main/content/mods/sound-physics-remastered-neoforge-1.5.2%2B26.3.jar",
+      "size": 202021,
+      "sha256": "36fd02710be7c0830856b6e2bbddc90648b8cf5991790c81d55f48102efb1746"
+    },
+    {
+      "path": "mods/spatial-gui-1.11.1+26.3-neoforge.jar",
+      "url": "https://raw.githubusercontent.com/emrepvpyedek1-bit/Emoqqe/main/content/mods/spatial-gui-1.11.1%2B26.3-neoforge.jar",
+      "size": 747817,
+      "sha256": "cf601e79ec61ae883619e20378a564bd3ec0a5a12502abb38313f2ee88b058ae"
+    },
+    {
+      "path": "mods/squall-neoforge-1.0.4+mc26.3.jar",
+      "url": "https://raw.githubusercontent.com/emrepvpyedek1-bit/Emoqqe/main/content/mods/squall-neoforge-1.0.4%2Bmc26.3.jar",
+      "size": 1019858,
+      "sha256": "c29ddd8ad3b69337bf3156f112275e94352b047033959130d03ec31a46ba58ec"
+    },
+    {
+      "path": "mods/structure_pool_api-neoforge-1.3.0+26.3.jar",
+      "url": "https://raw.githubusercontent.com/emrepvpyedek1-bit/Emoqqe/main/content/mods/structure_pool_api-neoforge-1.3.0%2B26.3.jar",
+      "size": 126654,
+      "sha256": "1be17434bd11e7b4bd5fe040fdc8b660d3240d1e6e638e0c13f33e116e498714"
+    },
+    {
+      "path": "mods/swingingsigns-neoforge-1.0.1-mc26.3.jar",
+      "url": "https://raw.githubusercontent.com/emrepvpyedek1-bit/Emoqqe/main/content/mods/swingingsigns-neoforge-1.0.1-mc26.3.jar",
+      "size": 35530,
+      "sha256": "e4b138872b62f94310e6bade81360ccab70fe51a5da39bac09ddc44ced35f62d"
+    },
+    {
+      "path": "mods/talking-heads-1.1.4+26.3+neoforge.jar",
+      "url": "https://raw.githubusercontent.com/emrepvpyedek1-bit/Emoqqe/main/content/mods/talking-heads-1.1.4%2B26.3%2Bneoforge.jar",
+      "size": 285496,
+      "sha256": "242ce536bd7baa669ff39394766b8f0b6af1b341308265ac7b9e15c1e2181575"
+    },
+    {
+      "path": "mods/typinganimation-1.5.0-26.3-neoforge.jar",
+      "url": "https://raw.githubusercontent.com/emrepvpyedek1-bit/Emoqqe/main/content/mods/typinganimation-1.5.0-26.3-neoforge.jar",
+      "size": 522611,
+      "sha256": "a58e55dce98a3bd67606d7c35be4b29cf150d81bbf531498bdb14fb6f33ee27b"
+    },
+    {
+      "path": "mods/voicemessages-neoforge-1.0.14-26.3.jar",
+      "url": "https://raw.githubusercontent.com/emrepvpyedek1-bit/Emoqqe/main/content/mods/voicemessages-neoforge-1.0.14-26.3.jar",
+      "size": 135011,
+      "sha256": "e31718ffa5de66d69ec0b6175010ee93281bf6173f6836380776317748aa83a8"
+    },
+    {
+      "path": "mods/weatherglass-0.6.2-26.3-neoforge.jar",
+      "url": "https://raw.githubusercontent.com/emrepvpyedek1-bit/Emoqqe/main/content/mods/weatherglass-0.6.2-26.3-neoforge.jar",
+      "size": 613277,
+      "sha256": "4ba897e9e91f961facbeace3b7d8356161bf65cda20d56dfa58b0953f6d918bc"
+    },
+    {
+      "path": "mods/yet_another_config_lib_v3-3.9.7+26.3-neoforge.jar",
+      "url": "https://raw.githubusercontent.com/emrepvpyedek1-bit/Emoqqe/main/content/mods/yet_another_config_lib_v3-3.9.7%2B26.3-neoforge.jar",
+      "size": 1117503,
+      "sha256": "6f7ab07ed3ad69636e15b4ec838cecd961513349b1d7f33604316ee82a8b020c"
+    },
+    {
+      "path": "mods/zoomify-2.17.0+mc26.3-universal.jar",
+      "url": "https://raw.githubusercontent.com/emrepvpyedek1-bit/Emoqqe/main/content/mods/zoomify-2.17.0%2Bmc26.3-universal.jar",
+      "size": 579146,
+      "sha256": "134edcc2992d2f6c3793746101dec1aba3ef02f046024fd280afb09094593027"
+    },
+    {
+      "path": "resourcepacks/AL-s-Spiders-Revamped-FA-2.0.1.zip",
+      "url": "https://raw.githubusercontent.com/emrepvpyedek1-bit/Emoqqe/main/content/resourcepacks/AL-s-Spiders-Revamped-FA-2.0.1.zip",
+      "size": 155595,
+      "sha256": "fa47af887a2f7358a67d250b5354d5419ec69cb3872ffc73483a7ba3ae424e74"
+    },
+    {
+      "path": "resourcepacks/BSP x FreshAnimations (v1.11.1).zip",
+      "url": "https://raw.githubusercontent.com/emrepvpyedek1-bit/Emoqqe/main/content/resourcepacks/BSP%20x%20FreshAnimations%20%28v1.11.1%29.zip",
+      "size": 777491,
+      "sha256": "7f0deaa8b68747c0dd9255ce813fbda5d932de4f56e1bf45e22a9ca0ddbb5a6c"
+    },
+    {
+      "path": "resourcepacks/bubblellaneous_RP_v3-0-8.zip",
+      "url": "https://raw.githubusercontent.com/emrepvpyedek1-bit/Emoqqe/main/content/resourcepacks/bubblellaneous_RP_v3-0-8.zip",
+      "size": 2663358,
+      "sha256": "ee221628994cbbf6a1a08447787089e55a49252703715031dcbbb71451fef616"
+    },
+    {
+      "path": "resourcepacks/ButterBee_resources-1.1.2-26.3.zip",
+      "url": "https://raw.githubusercontent.com/emrepvpyedek1-bit/Emoqqe/main/content/resourcepacks/ButterBee_resources-1.1.2-26.3.zip",
+      "size": 371013,
+      "sha256": "4940ce8858c8154e2bffb2c400bd5d559727e2488687f06cfff9a1473591deac"
+    },
+    {
+      "path": "resourcepacks/CropAndKettle-v1.3.17-Resource-Pack.zip",
+      "url": "https://raw.githubusercontent.com/emrepvpyedek1-bit/Emoqqe/main/content/resourcepacks/CropAndKettle-v1.3.17-Resource-Pack.zip",
+      "size": 10372461,
+      "sha256": "1a5dafe8887494a262d38495aca746970f2f5c4ec4b959a48f9aaf6d207ac95c"
+    },
+    {
+      "path": "resourcepacks/Drigo 3D Lantern's x Punchy.zip",
+      "url": "https://raw.githubusercontent.com/emrepvpyedek1-bit/Emoqqe/main/content/resourcepacks/Drigo%203D%20Lantern%27s%20x%20Punchy.zip",
+      "size": 5841542,
+      "sha256": "779af72745f9124fb91219fc0e03866cc1e8497b5457b5772f432b8b279487db"
+    },
+    {
+      "path": "resourcepacks/EMV_FreshAnimations.zip",
+      "url": "https://raw.githubusercontent.com/emrepvpyedek1-bit/Emoqqe/main/content/resourcepacks/EMV_FreshAnimations.zip",
+      "size": 455081,
+      "sha256": "c3c7c297c7cc783bb42177eee747a397874b47d532acf4aa74ff747b5523c0dd"
+    },
+    {
+      "path": "resourcepacks/Enchantment Glows v1.12.1.zip",
+      "url": "https://raw.githubusercontent.com/emrepvpyedek1-bit/Emoqqe/main/content/resourcepacks/Enchantment%20Glows%20v1.12.1.zip",
+      "size": 2126138,
+      "sha256": "87164555d248f373f80a2889e17cfc4bc12631e5f32400ee5d7ea0cd0d851592"
+    },
+    {
+      "path": "resourcepacks/FA+Player-v1.1.zip",
+      "url": "https://raw.githubusercontent.com/emrepvpyedek1-bit/Emoqqe/main/content/resourcepacks/FA%2BPlayer-v1.1.zip",
+      "size": 110203,
+      "sha256": "9ee3ae5b2fe5cd980e4041429dc66d88243f5f2420e2814e5361c746ad937f33"
+    },
+    {
+      "path": "resourcepacks/Fancy_Beds-v4.2.zip",
+      "url": "https://raw.githubusercontent.com/emrepvpyedek1-bit/Emoqqe/main/content/resourcepacks/Fancy_Beds-v4.2.zip",
+      "size": 271419,
+      "sha256": "a3fc397bd86e97077fb741812c071af2d172b57576c18bfafeec0bbb237ebbad"
+    },
+    {
+      "path": "resourcepacks/Fresh Buckets.zip",
+      "url": "https://raw.githubusercontent.com/emrepvpyedek1-bit/Emoqqe/main/content/resourcepacks/Fresh%20Buckets.zip",
+      "size": 579481,
+      "sha256": "bb205b9179fbbf2953f7eaa96fa281b92261b72091d84fe53b28e3e4417c4f9d"
+    },
+    {
+      "path": "resourcepacks/Fyoncle's 3D Trims.zip",
+      "url": "https://raw.githubusercontent.com/emrepvpyedek1-bit/Emoqqe/main/content/resourcepacks/Fyoncle%27s%203D%20Trims.zip",
+      "size": 208306,
+      "sha256": "bd0d69e65c85be57e5c87fcce28d2130a6dca9f93ff5ea155cd25e2b9975a56f"
+    },
+    {
+      "path": "resourcepacks/KanAyi_ResourcePack_v8.zip",
+      "url": "https://raw.githubusercontent.com/emrepvpyedek1-bit/Emoqqe/main/content/resourcepacks/KanAyi_ResourcePack_v8.zip",
+      "size": 1630280,
+      "sha256": "f1c6c7117b885a5b6b7374b31b8773a77367b9af4089f1894f7da8dc6ddb5c93"
+    },
+    {
+      "path": "resourcepacks/KolSaati_RnewP.zip",
+      "url": "https://raw.githubusercontent.com/emrepvpyedek1-bit/Emoqqe/main/content/resourcepacks/KolSaati_RnewP.zip",
+      "size": 138182,
+      "sha256": "6fa763df2d505271508de59f6b5938193d37fca9011ee5ac2755fdfe4d3b8db7"
+    },
+    {
+      "path": "resourcepacks/KSPACK_26.3.zip",
+      "url": "https://raw.githubusercontent.com/emrepvpyedek1-bit/Emoqqe/main/content/resourcepacks/KSPACK_26.3.zip",
+      "size": 2539310,
+      "sha256": "977d51a56b3172e22990c795b0e5e10d4d2b398fa83770e9125753ffcbde8e11"
+    },
+    {
+      "path": "resourcepacks/mc_paint_v1.10.0_resource_pack.zip",
+      "url": "https://raw.githubusercontent.com/emrepvpyedek1-bit/Emoqqe/main/content/resourcepacks/mc_paint_v1.10.0_resource_pack.zip",
+      "size": 926362,
+      "sha256": "9d5e0ac76febfa473ee73635f04090b1a5ee8c33ed110e13d6db451e3d05d151"
+    },
+    {
+      "path": "resourcepacks/Myriad 1.6.6 Resource Pack.zip",
+      "url": "https://raw.githubusercontent.com/emrepvpyedek1-bit/Emoqqe/main/content/resourcepacks/Myriad%201.6.6%20Resource%20Pack.zip",
+      "size": 7249126,
+      "sha256": "ce3c1a044e693cfae3c98072e673650598e11c59bc0ef2dbaa785703154248f3"
+    },
+    {
+      "path": "resourcepacks/Reg's More Foods Resourcepack v1.5.2+26.3.zip",
+      "url": "https://raw.githubusercontent.com/emrepvpyedek1-bit/Emoqqe/main/content/resourcepacks/Reg%27s%20More%20Foods%20Resourcepack%20v1.5.2%2B26.3.zip",
+      "size": 2152156,
+      "sha256": "e50f3660ee9922c2288595e2a87a302dbb6b9d68582cd9b60374aad0af24186d"
+    },
+    {
+      "path": "resourcepacks/Small_Shield_&_Totem_2.11.zip",
+      "url": "https://raw.githubusercontent.com/emrepvpyedek1-bit/Emoqqe/main/content/resourcepacks/Small_Shield_%26_Totem_2.11.zip",
+      "size": 26509,
+      "sha256": "ff0badd6a7645912d1d719dc4bfdf473e4cfeb638a7df30083322d05c8f80660"
+    },
+    {
+      "path": "resourcepacks/Stellarity-6.0.1-RP.zip",
+      "url": "https://raw.githubusercontent.com/emrepvpyedek1-bit/Emoqqe/main/content/resourcepacks/Stellarity-6.0.1-RP.zip",
+      "size": 5650849,
+      "sha256": "4a7051949fe3a8290faa78885105a25df1d50c8adf4fcbf3579b2200e84c2a70"
+    },
+    {
+      "path": "resourcepacks/UD Refined - Lite - 1.20.2-1.21.x.zip",
+      "url": "https://raw.githubusercontent.com/emrepvpyedek1-bit/Emoqqe/main/content/resourcepacks/UD%20Refined%20-%20Lite%20-%201.20.2-1.21.x.zip",
+      "size": 6021825,
+      "sha256": "c7c42ed18d9adf577cc710c71f7af362d3c4a351b0aeab5d21b6d6d732b27cb5"
+    },
+    {
+      "path": "resourcepacks/Vanilla+ 26.0 Resource Pack.zip",
+      "url": "https://raw.githubusercontent.com/emrepvpyedek1-bit/Emoqqe/main/content/resourcepacks/Vanilla%2B%2026.0%20Resource%20Pack.zip",
+      "size": 17713774,
+      "sha256": "278eaef78c758c7828a0f87d0a55f1243f8b27f32e31d8eca8cffb14af087cd0"
+    },
+    {
+      "path": "resourcepacks/Visual Effects+.zip",
+      "url": "https://raw.githubusercontent.com/emrepvpyedek1-bit/Emoqqe/main/content/resourcepacks/Visual%20Effects%2B.zip",
+      "size": 27195450,
+      "sha256": "6ce6193c159271c9537bc541ca074f7534fb2d81967cf670e25add8ca350e14c"
+    },
+    {
+      "path": "resourcepacks/YeniBlok_Java_RP.zip",
+      "url": "https://raw.githubusercontent.com/emrepvpyedek1-bit/Emoqqe/main/content/resourcepacks/YeniBlok_Java_RP.zip",
+      "size": 119678,
+      "sha256": "fbc5a37f8b048c0fa8b24f3229628422c47e037b26bf21f0ec9b12b8b08c08c4"
+    },
+    {
+      "path": "resourcepacks/§3Fresh §bFlower Pots Rotated.zip",
+      "url": "https://raw.githubusercontent.com/emrepvpyedek1-bit/Emoqqe/main/content/resourcepacks/%C2%A73Fresh%20%C2%A7bFlower%20Pots%20Rotated.zip",
+      "size": 98751,
+      "sha256": "b0dbe68866edd816239aea41fa4489ee733ad3e92b3eba06f95bc6b8c0ddd20a"
+    },
+    {
+      "path": "resourcepacks/§3Fresh §bFlower Pots.zip",
+      "url": "https://raw.githubusercontent.com/emrepvpyedek1-bit/Emoqqe/main/content/resourcepacks/%C2%A73Fresh%20%C2%A7bFlower%20Pots.zip",
+      "size": 43374,
+      "sha256": "ec3a1bafdeb0e1ee680cc278ef488b667358f32b88600d2fa59fb256c36394c5"
+    },
+    {
+      "path": "config/create-adapted/external-assets/create-1.21.1-6.0.10.jar",
+      "url": "https://raw.githubusercontent.com/emrepvpyedek1-bit/Emoqqe/main/content/config/create-adapted/external-assets/create-1.21.1-6.0.10.jar",
+      "size": 19123767,
+      "sha256": "ef87fe5709f1ba1f5b8bb20a2925b5afb4669e178fd6d8bf10c167759eefe37a"
+    }
+  ]
+}
