@@ -12,8 +12,15 @@ git commit -m "guncelleme"
 
 echo [3/3] GitHub'a yukleniyor. Giris penceresi acilirsa tarayicidan onayla...
 git push
+if not errorlevel 1 goto :pushok
+
+echo.
+echo GitHub'da bilgisayarinda olmayan bir degisiklik var (muhtemelen siteden elle yaptigin bir islem).
+echo Bilgisayardaki klasor esas alinacak, GitHub ona gore guncellenecek...
+git push --force origin main
 if errorlevel 1 goto :hata
 
+:pushok
 echo.
 echo BITTI. Arkadaslarin launcher'i actiginda yeni modlar otomatik inecek.
 echo (GitHub linkleri birkac dakika gec guncellenebilir, hemen test edersen 5 dk bekle.)
