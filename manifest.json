@@ -101,12 +101,6 @@
       "sha256": "dc5ffd20a2dc1f582c21ecd48f117a68677dbcb7afb554bbcfbd1c1916d6a98c"
     },
     {
-      "path": "mods/immersive_armors-1.8.3+26.3-neoforge.jar",
-      "url": "https://raw.githubusercontent.com/emrepvpyedek1-bit/Emoqqe/main/content/mods/immersive_armors-1.8.3%2B26.3-neoforge.jar",
-      "size": 1281177,
-      "sha256": "8dd38cc13ae4278150dd2063aea714d543b72af44cd4f9cce6a5773134098b8b"
-    },
-    {
       "path": "mods/jei-26.3-neoforge-31.14.0.72.jar",
       "url": "https://raw.githubusercontent.com/emrepvpyedek1-bit/Emoqqe/main/content/mods/jei-26.3-neoforge-31.14.0.72.jar",
       "size": 2403531,
@@ -215,6 +209,12 @@
       "sha256": "55ca118cd8a84aac6efe1709d8f3e0b0fd982935639ea6a51bd16a588d8ea16b"
     },
     {
+      "path": "mods/SkinsRestorer-Mod-NeoForge-15.12.6.jar",
+      "url": "https://raw.githubusercontent.com/emrepvpyedek1-bit/Emoqqe/main/content/mods/SkinsRestorer-Mod-NeoForge-15.12.6.jar",
+      "size": 6814753,
+      "sha256": "ac0810e01eac59810c10d95dae16b6f5b0dacd3a1d3dae5fe9d0b35515ef0f6b"
+    },
+    {
       "path": "mods/sodium-neoforge-0.9.3-beta.4+mc26.3.jar",
       "url": "https://raw.githubusercontent.com/emrepvpyedek1-bit/Emoqqe/main/content/mods/sodium-neoforge-0.9.3-beta.4%2Bmc26.3.jar",
       "size": 1210614,
@@ -225,18 +225,6 @@
       "url": "https://raw.githubusercontent.com/emrepvpyedek1-bit/Emoqqe/main/content/mods/sound-physics-remastered-neoforge-1.5.2%2B26.3.jar",
       "size": 202021,
       "sha256": "36fd02710be7c0830856b6e2bbddc90648b8cf5991790c81d55f48102efb1746"
-    },
-    {
-      "path": "mods/spatial-gui-1.11.1+26.3-neoforge.jar",
-      "url": "https://raw.githubusercontent.com/emrepvpyedek1-bit/Emoqqe/main/content/mods/spatial-gui-1.11.1%2B26.3-neoforge.jar",
-      "size": 747817,
-      "sha256": "cf601e79ec61ae883619e20378a564bd3ec0a5a12502abb38313f2ee88b058ae"
-    },
-    {
-      "path": "mods/spell_engine-neoforge-1.10.9+26.3.jar",
-      "url": "https://raw.githubusercontent.com/emrepvpyedek1-bit/Emoqqe/main/content/mods/spell_engine-neoforge-1.10.9%2B26.3.jar",
-      "size": 4680312,
-      "sha256": "614302e6684ef46fc938a9ce0a94cdcc887dbc7913df3cc9c9343d5772e64b44"
     },
     {
       "path": "mods/squall-neoforge-1.0.4+mc26.3.jar",
