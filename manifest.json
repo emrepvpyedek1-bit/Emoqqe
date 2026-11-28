@@ -179,6 +179,12 @@
       "sha256": "6aba3187c3f15b6ddc96ad1ccd15d8f532b0e44818f880d4e7b71f4d117f7560"
     },
     {
+      "path": "mods/PlayerAnimationLibMerged-1.2.10+mc.26.3.jar",
+      "url": "https://raw.githubusercontent.com/emrepvpyedek1-bit/Emoqqe/main/content/mods/PlayerAnimationLibMerged-1.2.10%2Bmc.26.3.jar",
+      "size": 412466,
+      "sha256": "87defcd2665367ccaa1afbc0aefe993fa84d8132a66dbea30d73d7f53a7ab144"
+    },
+    {
       "path": "mods/PlayerAnimationLibMerged-1.2.9+mc.26.3.jar",
       "url": "https://raw.githubusercontent.com/emrepvpyedek1-bit/Emoqqe/main/content/mods/PlayerAnimationLibMerged-1.2.9%2Bmc.26.3.jar",
       "size": 411384,
@@ -225,6 +231,12 @@
       "url": "https://raw.githubusercontent.com/emrepvpyedek1-bit/Emoqqe/main/content/mods/spatial-gui-1.11.1%2B26.3-neoforge.jar",
       "size": 747817,
       "sha256": "cf601e79ec61ae883619e20378a564bd3ec0a5a12502abb38313f2ee88b058ae"
+    },
+    {
+      "path": "mods/spell_engine-neoforge-1.10.9+26.3.jar",
+      "url": "https://raw.githubusercontent.com/emrepvpyedek1-bit/Emoqqe/main/content/mods/spell_engine-neoforge-1.10.9%2B26.3.jar",
+      "size": 4680312,
+      "sha256": "614302e6684ef46fc938a9ce0a94cdcc887dbc7913df3cc9c9343d5772e64b44"
     },
     {
       "path": "mods/squall-neoforge-1.0.4+mc26.3.jar",
