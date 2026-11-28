@@ -83,12 +83,6 @@
       "sha256": "4b2f8797242d3b7102ff6465a2fdebaf58bcea7b1b5042f5eff8bc1c19e32955"
     },
     {
-      "path": "mods/gazebo-neoforge-2.2.1+26.3.jar",
-      "url": "https://raw.githubusercontent.com/emrepvpyedek1-bit/Emoqqe/main/content/mods/gazebo-neoforge-2.2.1%2B26.3.jar",
-      "size": 112349,
-      "sha256": "e4b368ec796491375ca131bdb8922f22a7c1df544825dce9b88ed5bf6cb421d0"
-    },
-    {
       "path": "mods/haze-neoforge-1.1.0+mc26.3.jar",
       "url": "https://raw.githubusercontent.com/emrepvpyedek1-bit/Emoqqe/main/content/mods/haze-neoforge-1.1.0%2Bmc26.3.jar",
       "size": 97471,
