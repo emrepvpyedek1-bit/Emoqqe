@@ -275,6 +275,12 @@
       "sha256": "6f7ab07ed3ad69636e15b4ec838cecd961513349b1d7f33604316ee82a8b020c"
     },
     {
+      "path": "mods/yyzsbackpack-0.0.11-reborn+26.3.jar",
+      "url": "https://raw.githubusercontent.com/emrepvpyedek1-bit/Emoqqe/main/content/mods/yyzsbackpack-0.0.11-reborn%2B26.3.jar",
+      "size": 354250,
+      "sha256": "b4278aa1bbe37797ac8271754b7a52def0256ce9f19877b96ed55ad1b2be0934"
+    },
+    {
       "path": "mods/zoomify-2.17.0+mc26.3-universal.jar",
       "url": "https://raw.githubusercontent.com/emrepvpyedek1-bit/Emoqqe/main/content/mods/zoomify-2.17.0%2Bmc26.3-universal.jar",
       "size": 579146,
