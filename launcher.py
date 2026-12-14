@@ -1,4 +1,5 @@
-import os, sys, json, shutil, threading, subprocess, hashlib, uuid, urllib.request
+import os, sys, json, shutil, threading, subprocess, hashlib, uuid, urllib.request, time
+from concurrent.futures import ThreadPoolExecutor, wait, FIRST_EXCEPTION
 from pathlib import Path
 import customtkinter as ctk
 import minecraft_launcher_lib as mll
@@ -178,18 +179,31 @@ def sha256_of(p):
     return h.hexdigest()
 
 
-def download(url, dest, on_chunk=None):
+def download(url, dest, on_chunk=None, size=None):
     dest.parent.mkdir(parents=True, exist_ok=True)
     tmp = dest.with_name(dest.name + ".part")
-    req = urllib.request.Request(url, headers=UA)
-    with urllib.request.urlopen(req, timeout=60) as r, open(tmp, "wb") as out:
-        while True:
-            ch = r.read(1 << 16)
-            if not ch:
-                break
-            out.write(ch)
-            if on_chunk:
-                on_chunk(len(ch))
+    have = tmp.stat().st_size if size and tmp.exists() else 0
+    if size and have >= size:
+        have = 0
+    headers = dict(UA)
+    if have:
+        headers["Range"] = "bytes=%d-" % have
+    req = urllib.request.Request(url, headers=headers)
+    with urllib.request.urlopen(req, timeout=20) as r:
+        if r.status != 206:
+            have = 0
+        if have and on_chunk:
+            on_chunk(have)
+        with open(tmp, "ab" if have else "wb") as out:
+            while True:
+                ch = r.read(1 << 16)
+                if not ch:
+                    break
+                out.write(ch)
+                if on_chunk:
+                    on_chunk(len(ch))
+    if size and tmp.stat().st_size < size:
+        raise RuntimeError("bağlantı yarıda koptu")
     os.replace(tmp, dest)
 
 
@@ -216,17 +230,47 @@ def sync_manifest(m, status, progress, enabled=()):
         todo.append((t, e))
     total = sum(e["size"] for _, e in todo) or 1
     done = [0]
+    lock = threading.Lock()
 
-    def tick(n):
-        done[0] += n
-        progress(done[0] / total)
+    def fetch(t, e):
+        for attempt in range(1, 21):
+            got = [0]
 
-    for i, (t, e) in enumerate(todo, 1):
-        status("İndiriliyor (%d/%d): %s" % (i, len(todo), t.name))
-        download(e["url"], t, tick)
-        if sha256_of(t) != e["sha256"]:
-            t.unlink(missing_ok=True)
-            raise RuntimeError("Dosya bozuk indi (hash uyuşmuyor): " + t.name)
+            def tick(n):
+                got[0] += n
+                with lock:
+                    done[0] += n
+
+            try:
+                download(e["url"], t, tick, e["size"])
+                if sha256_of(t) != e["sha256"]:
+                    t.unlink(missing_ok=True)
+                    raise RuntimeError("hash uyuşmuyor")
+                return
+            except Exception as ex:
+                with lock:
+                    done[0] -= got[0]
+                if attempt == 20:
+                    raise RuntimeError("%s indirilemedi: %s" % (t.name, ex))
+                time.sleep(2)
+
+    pool = ThreadPoolExecutor(max_workers=6)
+    try:
+        pending = {pool.submit(fetch, t, e) for t, e in todo}
+        last, last_time, speed = 0, time.time(), 0
+        while pending:
+            finished, pending = wait(pending, timeout=1, return_when=FIRST_EXCEPTION)
+            for f in finished:
+                f.result()
+            now = time.time()
+            if now - last_time >= 1:
+                speed = max(0, done[0] - last) / (now - last_time)
+                last, last_time = done[0], now
+            status("İndiriliyor (%d/%d)\n%.1f / %.1f MB  •  %.2f MB/s" % (
+                len(todo) - len(pending), len(todo), done[0] / 1e6, total / 1e6, speed / 1e6))
+            progress(done[0] / total)
+    finally:
+        pool.shutdown(wait=True, cancel_futures=True)
     for d in managed:
         base = GAME / d
         if base.exists():

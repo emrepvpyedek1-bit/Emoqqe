@@ -1086,7 +1086,7 @@
     },
     {
       "path": "mods/theabyss-neoforge-1.1.0.jar",
-      "url": "https://raw.githubusercontent.com/emrepvpyedek1-bit/Emoqqe/main/content/mods/theabyss-neoforge-1.1.0.jar",
+      "url": "https://github.com/emrepvpyedek1-bit/Emoqqe/releases/download/dosyalar/theabyss-neoforge-1.1.0.jar",
       "size": 61614974,
       "sha256": "94334f0fbd01166c9c1032a3203256d011e86f8a194d32668f53b68a7fb0363d"
     },
@@ -1188,7 +1188,7 @@
     },
     {
       "path": "mods/webcam-neoforge-4.4.1-26.3.jar",
-      "url": "https://raw.githubusercontent.com/emrepvpyedek1-bit/Emoqqe/main/content/mods/webcam-neoforge-4.4.1-26.3.jar",
+      "url": "https://github.com/emrepvpyedek1-bit/Emoqqe/releases/download/dosyalar/webcam-neoforge-4.4.1-26.3.jar",
       "size": 90922209,
       "sha256": "0129a32d043ebf3dba233400df08d59e118e97c20ca3fc52f1e0f71e3ae31173"
     },

@@ -21,6 +21,11 @@ DIRS = ["mods", "resourcepacks", "shaderpacks", "config"]
 MANAGED = ["mods", "resourcepacks"]
 SKIP = ("BURAYA_AT", ".gitkeep", ".part")
 
+# Bu dosyalar repodan değil GitHub Releases'tan indirilir (etiket: dosyalar).
+# Listeye eklediğin dosyayı önce o release'e yükle.
+RELEASE_BASE = "https://github.com/emrepvpyedek1-bit/Emoqqe/releases/download/dosyalar"
+RELEASE_FILES = {"webcam-neoforge-4.4.1-26.3.jar", "theabyss-neoforge-1.1.0.jar"}
+
 
 def sha256_of(p):
     h = hashlib.sha256()
@@ -59,6 +64,8 @@ def main():
             url = base + "/" + quote(f.name)
         else:
             url = base + "/" + quote(src_rel)
+        if f.name in RELEASE_FILES:
+            url = RELEASE_BASE + "/" + quote(f.name)
         size = f.stat().st_size
         if "raw.githubusercontent.com" in base and size > 95 * 1024 * 1024:
             print("UYARI: %s %d MB, GitHub repo dosya sınırı 100 MB. Releases + --flat kullan." % (src_rel, size // 1048576))
