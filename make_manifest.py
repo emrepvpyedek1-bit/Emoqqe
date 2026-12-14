@@ -3,6 +3,10 @@
 content/ klasöründeki mods, resourcepacks, shaderpacks, config dosyalarını tarar,
 her dosya için boyut + sha256 hesaplar ve manifest.json üretir.
 
+İsteğe bağlı modlar (oyuncu launcher'da kutuyu işaretlerse inen modlar):
+    content/optional/<grup>/dosya.jar   ->  oyuncuda mods/dosya.jar
+Grup klasörünün adı, config.json'daki optional_mods içindeki "id" ile aynı olmalı.
+
 Kullanım (GitHub repo, dosyalar repoda content/ altında):
     python make_manifest.py --base https://raw.githubusercontent.com/KULLANICI/REPO/main/content
 
@@ -39,25 +43,43 @@ def main():
         sys.exit("HATA: '%s' klasörü bulunamadı. Bu scripti HordeLauncher klasöründe çalıştır." % a.content)
     base = a.base.rstrip("/")
 
-    files, seen = [], {}
+    files, seen_names, seen_paths = [], {}, {}
+
+    def add(f, path, group=None):
+        src_rel = f.relative_to(root).as_posix()
+        if path in seen_paths:
+            sys.exit("HATA: Aynı yola iki dosya düşüyor: %s (%s ve %s)" % (path, seen_paths[path], src_rel))
+        seen_paths[path] = src_rel
+        if a.flat:
+            if f.name in seen_names:
+                sys.exit("HATA: --flat modunda aynı isimli iki dosya var: %s ve %s" % (seen_names[f.name], src_rel))
+            seen_names[f.name] = src_rel
+            if " " in f.name:
+                print("UYARI: '%s' adında boşluk var, GitHub Releases boşlukları noktaya çevirir. Dosya adını değiştir." % f.name)
+            url = base + "/" + quote(f.name)
+        else:
+            url = base + "/" + quote(src_rel)
+        size = f.stat().st_size
+        if "raw.githubusercontent.com" in base and size > 95 * 1024 * 1024:
+            print("UYARI: %s %d MB, GitHub repo dosya sınırı 100 MB. Releases + --flat kullan." % (src_rel, size // 1048576))
+        e = {"path": path, "url": url, "size": size, "sha256": sha256_of(f)}
+        if group:
+            e["optional"] = group
+        files.append(e)
+
     for d in DIRS:
-        for f in sorted((root / d).rglob("*")) if (root / d).exists() else []:
-            if not f.is_file() or any(s in f.name for s in SKIP):
-                continue
-            rel = f.relative_to(root).as_posix()
-            if a.flat:
-                if f.name in seen:
-                    sys.exit("HATA: --flat modunda aynı isimli iki dosya var: %s ve %s" % (seen[f.name], rel))
-                seen[f.name] = rel
-                if " " in f.name:
-                    print("UYARI: '%s' adında boşluk var, GitHub Releases boşlukları noktaya çevirir. Dosya adını değiştir." % f.name)
-                url = base + "/" + quote(f.name)
-            else:
-                url = base + "/" + quote(rel)
-            size = f.stat().st_size
-            if "raw.githubusercontent.com" in base and size > 95 * 1024 * 1024:
-                print("UYARI: %s %d MB, GitHub repo dosya sınırı 100 MB. Releases + --flat kullan." % (rel, size // 1048576))
-            files.append({"path": rel, "url": url, "size": size, "sha256": sha256_of(f)})
+        if not (root / d).exists():
+            continue
+        for f in sorted((root / d).rglob("*")):
+            if f.is_file() and not any(s in f.name for s in SKIP):
+                add(f, f.relative_to(root).as_posix())
+
+    opt_root = root / "optional"
+    if opt_root.exists():
+        for g in sorted(p for p in opt_root.iterdir() if p.is_dir()):
+            for f in sorted(g.rglob("*")):
+                if f.is_file() and not any(s in f.name for s in SKIP):
+                    add(f, "mods/" + f.relative_to(g).as_posix(), group=g.name)
 
     if not files:
         sys.exit("HATA: content klasöründe hiç dosya bulunamadı.")
@@ -67,7 +89,7 @@ def main():
     total = sum(f["size"] for f in files) / 1048576
     print("Bitti: %s (%d dosya, %.1f MB)" % (a.out, len(files), total))
     for f in files:
-        print("  ", f["path"])
+        print("  ", f["path"], ("  [isteğe bağlı: %s]" % f["optional"]) if f.get("optional") else "")
 
 
 if __name__ == "__main__":

@@ -3,6 +3,11 @@ from pathlib import Path
 import customtkinter as ctk
 import minecraft_launcher_lib as mll
 
+try:
+    import kanayi_guide
+except Exception:
+    kanayi_guide = None
+
 BASE = Path(sys.executable).parent if getattr(sys, "frozen", False) else Path(__file__).parent
 CFG = json.loads((BASE / "config.json").read_text(encoding="utf-8"))
 NAME = CFG["launcher_name"]
@@ -16,6 +21,7 @@ UA = {"User-Agent": NAME + "-Launcher"}
 
 ctk.set_appearance_mode("dark")
 RED, RED_H = "#c0392b", "#e74c3c"
+LANGS = {"Türkçe": "tr_tr", "English": "en_us"}
 
 
 def load_settings():
@@ -35,6 +41,58 @@ def offline_uuid(name):
     h[6] = (h[6] & 0x0F) | 0x30
     h[8] = (h[8] & 0x3F) | 0x80
     return str(uuid.UUID(bytes=bytes(h)))
+
+
+def _ps(s):
+    return "'" + str(s).replace("'", "''") + "'"
+
+
+def shortcut_cmd(exe, icon):
+    folder = str(Path(exe).parent)
+    script = ("$d=[Environment]::GetFolderPath('Desktop');"
+              "$s=(New-Object -ComObject WScript.Shell).CreateShortcut((Join-Path $d %s));"
+              "$s.TargetPath=%s;$s.WorkingDirectory=%s;$s.IconLocation=%s;$s.Save()"
+              % (_ps(NAME + ".lnk"), _ps(exe), _ps(folder), _ps(icon)))
+    return ["powershell", "-NoProfile", "-NonInteractive", "-Command", script]
+
+
+def ensure_shortcut(st):
+    if os.name != "nt" or not getattr(sys, "frozen", False):
+        return
+    exe = str(Path(sys.executable).resolve())
+    if st.get("shortcut_target") == exe:
+        return
+    try:
+        ico = BASE / "assets" / "icon.ico"
+        icon = str(ico) if ico.exists() else exe + ",0"
+        r = subprocess.run(shortcut_cmd(exe, icon), capture_output=True, creationflags=0x08000000, timeout=30)
+        if r.returncode == 0:
+            st["shortcut_target"] = exe
+            save_settings(st)
+    except Exception:
+        pass
+
+
+def load_guide_data():
+    try:
+        return json.loads((BASE / "assets" / "kanayi.json").read_text(encoding="utf-8"))
+    except Exception:
+        return None
+
+
+def fetch_guide_data():
+    url = CFG.get("info_url", "").strip()
+    if not url:
+        return None
+    try:
+        req = urllib.request.Request(url, headers=UA)
+        with urllib.request.urlopen(req, timeout=8) as r:
+            d = json.loads(r.read().decode("utf-8"))
+        if d.get("mobs") and d.get("config"):
+            return d
+    except Exception:
+        pass
+    return None
 
 
 def find_java():
@@ -135,7 +193,7 @@ def download(url, dest, on_chunk=None):
     os.replace(tmp, dest)
 
 
-def sync_manifest(m, status, progress):
+def sync_manifest(m, status, progress, enabled=()):
     files = m.get("files", [])
     if not files:
         raise RuntimeError("Manifest boş, güncelleme iptal edildi.")
@@ -143,6 +201,9 @@ def sync_manifest(m, status, progress):
     root = GAME.resolve()
     wanted = {}
     for e in files:
+        g = e.get("optional")
+        if g and g not in enabled:
+            continue
         t = (GAME / e["path"]).resolve()
         if root not in t.parents:
             raise RuntimeError("Manifestte geçersiz yol: " + e["path"])
@@ -175,6 +236,11 @@ def sync_manifest(m, status, progress):
     progress(1)
 
 
+def enabled_optionals(st):
+    sel = st.get("optional", {})
+    return {o["id"] for o in CFG.get("optional_mods", []) if sel.get(o["id"], o.get("default", False))}
+
+
 def update_content(st, status, progress):
     if MANIFEST_URL:
         try:
@@ -182,7 +248,7 @@ def update_content(st, status, progress):
         except Exception:
             m = None
         if m:
-            sync_manifest(m, status, progress)
+            sync_manifest(m, status, progress, enabled_optionals(st))
             st["manifest_synced"] = True
             return
         if st.get("manifest_synced"):
@@ -194,13 +260,10 @@ def update_content(st, status, progress):
 
 def ensure_options(st):
     opt = GAME / "options.txt"
-    lang = CFG.get("language", "tr_tr")
+    lang = st.get("lang") or CFG.get("language", "tr_tr")
     if not opt.exists():
         packs = ['"vanilla"'] + ['"file/%s"' % p.name for p in sorted((GAME / "resourcepacks").glob("*"))]
         opt.write_text('lang:%s\nresourcePacks:[%s]\n' % (lang, ",".join(packs)), encoding="utf-8")
-        st["lang_done"] = True
-        return
-    if st.get("lang_done"):
         return
     lines = opt.read_text(encoding="utf-8", errors="ignore").splitlines()
     out, found = [], False
@@ -212,8 +275,9 @@ def ensure_options(st):
             out.append(l)
     if not found:
         out.append("lang:" + lang)
-    opt.write_text("\n".join(out) + "\n", encoding="utf-8")
-    st["lang_done"] = True
+    text = "\n".join(out) + "\n"
+    if text != "\n".join(lines) + "\n":
+        opt.write_text(text, encoding="utf-8")
 
 
 class App(ctk.CTk):
@@ -242,6 +306,21 @@ class App(ctk.CTk):
         ctk.CTkSlider(panel, from_=2, to=16, number_of_steps=14, variable=self.ram_v, width=266,
                       command=lambda v: self.ram_l.configure(text="RAM: %d GB" % v)).place(x=32, y=245)
         self.ram_l.configure(text="RAM: %d GB" % self.ram_v.get())
+        ctk.CTkLabel(panel, text="Dil").place(x=32, y=274)
+        cur = self.st.get("lang") or CFG.get("language", "tr_tr")
+        cur_name = next((k for k, v in LANGS.items() if v == cur), "Türkçe")
+        self.lang_var = ctk.StringVar(value=cur_name)
+        ctk.CTkOptionMenu(panel, values=list(LANGS), variable=self.lang_var, width=194, height=30,
+                          fg_color="#2a2a33", button_color=RED, button_hover_color=RED_H).place(x=72, y=270)
+        self.opt_vars = {}
+        sel = self.st.get("optional", {})
+        oy = 312
+        for o in CFG.get("optional_mods", []):
+            v = ctk.IntVar(value=1 if sel.get(o["id"], o.get("default", False)) else 0)
+            self.opt_vars[o["id"]] = v
+            ctk.CTkCheckBox(panel, text=o["label"], variable=v, onvalue=1, offvalue=0,
+                            fg_color=RED, hover_color=RED_H).place(x=32, y=oy)
+            oy += 28
         self.bar = ctk.CTkProgressBar(panel, width=266, progress_color=RED)
         self.bar.set(0)
         self.bar.place(x=32, y=345)
@@ -250,7 +329,27 @@ class App(ctk.CTk):
         self.btn = ctk.CTkButton(panel, text="", width=266, height=52, font=("Segoe UI", 18, "bold"),
                                  fg_color=RED, hover_color=RED_H, command=self.on_click)
         self.btn.place(x=32, y=405)
+        self.guide_data = load_guide_data()
+        threading.Thread(target=self.refresh_guide, daemon=True).start()
+        ctk.CTkButton(self, text="KANLI AY REHBERİ", width=230, height=46, font=("Segoe UI", 15, "bold"),
+                      fg_color="#2a0d0d", hover_color=RED, border_width=2, border_color=RED,
+                      command=self.open_guide).place(x=565, y=410)
         self.refresh_btn()
+        threading.Thread(target=ensure_shortcut, args=(self.st,), daemon=True).start()
+
+    def refresh_guide(self):
+        d = fetch_guide_data()
+        if d:
+            self.guide_data = d
+
+    def open_guide(self):
+        if kanayi_guide is None or not self.guide_data:
+            self.status.configure(text="Rehber dosyası bulunamadı (assets/kanayi.json).")
+            return
+        try:
+            kanayi_guide.open_guide(self, self.guide_data)
+        except Exception as e:
+            self.status.configure(text="Rehber açılamadı: %s" % e)
 
     def installed(self):
         return bool(self.st.get("installed")) and find_installed_version() is not None
@@ -277,7 +376,8 @@ class App(ctk.CTk):
         if not (3 <= len(n) <= 16) or not all(c.isalnum() or c == "_" for c in n):
             self.status.configure(text="Oyuncu adı 3-16 karakter, harf/rakam/_ olmalı.")
             return
-        self.st.update(name=n, ram=self.ram_v.get())
+        self.st.update(name=n, ram=self.ram_v.get(), lang=LANGS.get(self.lang_var.get(), "tr_tr"),
+                       optional={k: bool(v.get()) for k, v in self.opt_vars.items()})
         save_settings(self.st)
         self.btn.configure(state="disabled")
         threading.Thread(target=self.work, args=(n,), daemon=True).start()

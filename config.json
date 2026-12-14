@@ -2,8 +2,16 @@
   "launcher_name": "HordeSMP",
   "minecraft_version": "26.3",
   "neoforge_version": "26.3.0.100",
-  "server_ip": "213.146.184.66",
+  "server_ip": "play.farm4craft.com",
   "default_ram_gb": 4,
   "language": "tr_tr",
-  "manifest_url": "https://raw.githubusercontent.com/emrepvpyedek1-bit/Emoqqe/main/manifest.json"
+  "manifest_url": "https://raw.githubusercontent.com/emrepvpyedek1-bit/Emoqqe/main/manifest.json",
+  "optional_mods": [
+    {
+      "id": "replaymod",
+      "label": "Replay Mod",
+      "default": false
+    }
+  ],
+  "info_url": "https://raw.githubusercontent.com/emrepvpyedek1-bit/Emoqqe/main/assets/kanayi.json"
 }

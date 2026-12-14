@@ -1,0 +1,483 @@
+{
+ "version": "v23",
+ "config": {
+  "arasi": 10,
+  "bas": 14000,
+  "sure": 12000,
+  "aralik": 300,
+  "asama_sure": 2400,
+  "taban": 6,
+  "artis": 1,
+  "hartis": 8,
+  "as_adet": 2,
+  "adet_yuzde": 50,
+  "amaks": 40,
+  "maks": 125,
+  "hbas": 2,
+  "hp_l": 35,
+  "dm_l": 15,
+  "sp_l": 3,
+  "lmaks": 15,
+  "as_hp": 15,
+  "as_dm": 8,
+  "as_sp": 2
+ },
+ "mobs": [
+  {
+   "id": "curuk",
+   "name": "Çürük Zombi",
+   "hp": 20,
+   "dmg": 3,
+   "slots": 12,
+   "min_stage": 0,
+   "min_raid": 1,
+   "base_pool": true,
+   "tags": [
+    "Temel"
+   ],
+   "speed": "Normal",
+   "lines": [
+    "Standart baskın zombisi. Çürük deri zırh giyer, en sık karşılaşacağın düşman."
+   ]
+  },
+  {
+   "id": "sicrayan",
+   "name": "Sıçrayan",
+   "hp": 18,
+   "dmg": 3,
+   "slots": 6,
+   "min_stage": 0,
+   "min_raid": 1,
+   "base_pool": true,
+   "tags": [
+    "Zıplar"
+   ],
+   "speed": "Hızlı",
+   "lines": [
+    "Oyuncu 5-18 blok uzaktaysa yaklaşık 4 saniyede bir üstüne atlar.",
+    "Kırmızı (kanlı) zırh giyer."
+   ]
+  },
+  {
+   "id": "husk",
+   "name": "Husk",
+   "hp": 20,
+   "dmg": 3,
+   "slots": 6,
+   "min_stage": 0,
+   "min_raid": 1,
+   "base_pool": true,
+   "tags": [
+    "Temel"
+   ],
+   "speed": "Normal",
+   "lines": [
+    "Çöl zombisi. Güneşte yanmaz, vurduğu oyuncuya açlık verir (vanilla özelliği)."
+   ]
+  },
+  {
+   "id": "kosucu",
+   "name": "Koşucu",
+   "hp": 10,
+   "dmg": 3,
+   "slots": 8,
+   "min_stage": 0,
+   "min_raid": 1,
+   "base_pool": true,
+   "tags": [
+    "Küçük",
+    "Hızlı"
+   ],
+   "speed": "Hızlı",
+   "lines": [
+    "Bebek zombi: canı az ama küçük olduğu için vurması zor ve hızlı."
+   ]
+  },
+  {
+   "id": "hizli",
+   "name": "Hızlı Zombi",
+   "hp": 16,
+   "dmg": 3,
+   "slots": 8,
+   "min_stage": 0,
+   "min_raid": 1,
+   "base_pool": true,
+   "tags": [
+    "Hızlı"
+   ],
+   "speed": "Çok hızlı",
+   "lines": [
+    "Mumya sargılı. En hızlı normal zombi, arkasında bulut izi bırakır."
+   ]
+  },
+  {
+   "id": "tirmanici",
+   "name": "Tırmanıcı",
+   "hp": 20,
+   "dmg": 3,
+   "slots": 8,
+   "min_stage": 0,
+   "min_raid": 1,
+   "base_pool": true,
+   "tags": [
+    "Tırmanır"
+   ],
+   "speed": "Hızlı",
+   "lines": [
+    "Önü duvarsa havaya yükselip duvara tırmanır; yüksek yapılar onu durdurmaz."
+   ]
+  },
+  {
+   "id": "vahsi",
+   "name": "Vahşi Zombi",
+   "hp": 30,
+   "dmg": 5,
+   "slots": 6,
+   "min_stage": 0,
+   "min_raid": 1,
+   "base_pool": true,
+   "tags": [
+    "Güçlü"
+   ],
+   "speed": "Hızlı",
+   "lines": [
+    "Demir miğfer ve göğüslük giyer. Daha çok can ve hasar (5)."
+   ]
+  },
+  {
+   "id": "kemik",
+   "name": "Kemik Okçusu",
+   "hp": 20,
+   "dmg": null,
+   "slots": 5,
+   "min_stage": 0,
+   "min_raid": 1,
+   "base_pool": false,
+   "tags": [
+    "Menzilli"
+   ],
+   "speed": "Normal",
+   "lines": [
+    "Yaydan ok atar. Baskının her aşamasında çıkabilir.",
+    "Hasar çarpanı okçulara uygulanmaz, ama canı artar."
+   ]
+  },
+  {
+   "id": "fantom",
+   "name": "Fantom",
+   "hp": 20,
+   "dmg": null,
+   "slots": 3,
+   "min_stage": 1,
+   "min_raid": 1,
+   "base_pool": false,
+   "tags": [
+    "Uçan"
+   ],
+   "speed": "Uçar",
+   "lines": [
+    "Havadan saldırır, güneşte yanmaz. Duvar kırmaz, havada kalmak seni korumaz."
+   ]
+  },
+  {
+   "id": "karga",
+   "name": "Karga",
+   "hp": 6,
+   "dmg": 4,
+   "slots": 3,
+   "min_stage": 1,
+   "min_raid": 1,
+   "base_pool": false,
+   "tags": [
+    "Uçan",
+    "Küçük"
+   ],
+   "speed": "Uçar",
+   "lines": [
+    "Küçük ve zayıf uçan düşman, ama hasarı 4. Özel kuş modeli var, arkasında siyah toz bırakır."
+   ]
+  },
+  {
+   "id": "kusmukcu",
+   "name": "Kusmukçu",
+   "hp": 24,
+   "dmg": 3,
+   "slots": 6,
+   "min_stage": 1,
+   "min_raid": 1,
+   "base_pool": false,
+   "tags": [
+    "Menzilli",
+    "Zehir"
+   ],
+   "speed": "Yavaş",
+   "lines": [
+    "3 saniyede bir, 4-18 blok mesafedeki oyuncuya asit tükürür.",
+    "Asit yere düşünce yaklaşık 6,5 sn kalan bir gölet bırakır: içindekine 0,5 saniyede bir 2 hasar.",
+    "Asit çarparsa zehir (4 sn), mide bulantısı (5 sn), yavaşlık (3 sn) ve 2 hasar verir."
+   ]
+  },
+  {
+   "id": "patlayici",
+   "name": "Patlayıcı",
+   "hp": 14,
+   "dmg": 3,
+   "slots": 8,
+   "min_stage": 1,
+   "min_raid": 1,
+   "base_pool": false,
+   "tags": [
+    "Patlar"
+   ],
+   "speed": "Hızlı",
+   "lines": [
+    "Başında TNT var. Oyuncuya 2,5 blok yaklaşınca fitili yanar ve 1,2 saniyede patlar.",
+    "Ona hasar verirsen fitil 3,5 saniye yanar; o sürede öldürürsen patlamaz.",
+    "Patlama creeper gücünde ve yakındaki blokları da yıkar (kırılmaz bloklar hariç)."
+   ]
+  },
+  {
+   "id": "zehir",
+   "name": "Zehir Okçusu",
+   "hp": 16,
+   "dmg": null,
+   "slots": 4,
+   "min_stage": 1,
+   "min_raid": 1,
+   "base_pool": false,
+   "tags": [
+    "Menzilli",
+    "Zehir"
+   ],
+   "speed": "Normal",
+   "lines": [
+    "Bataklık iskeleti. Zehirli ok atar (vanilla bogged)."
+   ]
+  },
+  {
+   "id": "orumcek",
+   "name": "Dev Örümcek",
+   "hp": 30,
+   "dmg": 4,
+   "slots": 4,
+   "min_stage": 2,
+   "min_raid": 1,
+   "base_pool": false,
+   "tags": [
+    "Tırmanır",
+    "Büyük"
+   ],
+   "speed": "Hızlı",
+   "lines": [
+    "Normal örümceğin 1,5 katı boyunda, 30 can. Duvarlara tırmanabilir."
+   ]
+  },
+  {
+   "id": "yapici",
+   "name": "Yapıcı",
+   "hp": 20,
+   "dmg": 3,
+   "slots": 3,
+   "min_stage": 2,
+   "min_raid": 2,
+   "base_pool": false,
+   "tags": [
+    "Köprü kurar"
+   ],
+   "speed": "Hızlı",
+   "lines": [
+    "Elinde kırık taş (cobblestone) tutar. Sana ulaşmak için köprü ve basamak kurar.",
+    "Yüksekteysen altına basamak koyup yukarı çıkar."
+   ]
+  },
+  {
+   "id": "hayalet",
+   "name": "Hayalet",
+   "hp": 14,
+   "dmg": null,
+   "slots": 4,
+   "min_stage": 2,
+   "min_raid": 2,
+   "base_pool": false,
+   "tags": [
+    "Uçan",
+    "Duvardan geçer"
+   ],
+   "speed": "Uçar",
+   "lines": [
+    "Demir kılıçlı hayalet (vex). Bloklardan geçebilir, duvar seni korumaz."
+   ]
+  },
+  {
+   "id": "tank",
+   "name": "Tank",
+   "hp": 120,
+   "dmg": 9,
+   "slots": 4,
+   "min_stage": 2,
+   "min_raid": 2,
+   "base_pool": false,
+   "tags": [
+    "Dev",
+    "Zırhlı"
+   ],
+   "speed": "Yavaş",
+   "lines": [
+    "Netherite zırhlı, 1,6 kat boyunda dev. Geri itilmez (knockback bağışıklığı).",
+    "Yaklaşık 16 blok çevresindeki sandık, varil ve fırınları (bakır sandıklar dahil) hedef alır. 48 blok içindeki hedefe doğru yürür ve 2,5 saniyede kırar.",
+    "Hedef yoksa normal zombi gibi duvarları kırar, ama %50 daha yavaş."
+   ]
+  },
+  {
+   "id": "yikici",
+   "name": "Yıkıcı",
+   "hp": 90,
+   "dmg": null,
+   "slots": 2,
+   "min_stage": 2,
+   "min_raid": 2,
+   "base_pool": false,
+   "tags": [
+    "Dev"
+   ],
+   "speed": "Normal",
+   "lines": [
+    "Ravager. 90 can, ağır vuruşlar (vanilla davranış)."
+   ]
+  },
+  {
+   "id": "mantar",
+   "name": "Mantar Zombisi",
+   "hp": 20,
+   "dmg": 3,
+   "slots": 10,
+   "min_stage": 1,
+   "min_raid": 2,
+   "base_pool": false,
+   "tags": [
+    "Çevreyi bozar"
+   ],
+   "speed": "Normal",
+   "lines": [
+    "Last of Us tarzı. Geçtiği yeri bozar: taş türleri yosunlu taşa, taş tuğla yosunlu tuğlaya, çimen/toprak miselyuma dönüşür; bazen üstünde mantar biter.",
+    "Etrafındaki yaklaşık 2 blokluk alanı yaymaya devam eder."
+   ]
+  },
+  {
+   "id": "kikir",
+   "name": "Kıkırdayan",
+   "hp": 35,
+   "dmg": 8,
+   "slots": 5,
+   "min_stage": 2,
+   "min_raid": 2,
+   "base_pool": false,
+   "tags": [
+    "Çevreyi bozar",
+    "Hızlı"
+   ],
+   "speed": "Çok hızlı",
+   "lines": [
+    "Clicker. Tıkırdama sesiyle gelir (yaklaştıkça daha sık).",
+    "Mantar zombisi gibi çevresini bozar. Hasarı 8, canı 35."
+   ]
+  },
+  {
+   "id": "tuzakci",
+   "name": "Tuzakçı",
+   "hp": 24,
+   "dmg": 3,
+   "slots": 5,
+   "min_stage": 1,
+   "min_raid": 3,
+   "base_pool": false,
+   "tags": [
+    "Tuzak kurar"
+   ],
+   "speed": "Normal",
+   "lines": [
+    "Elinde tuzak tutar. Oyuncunun 14 blok çevresine kapan kurar: doğduktan yaklaşık 10 sn sonra başlar, 30 sn arayla, bir baskında en fazla 3 kapan (haritada toplam 30).",
+    "Kapana basan 4 hasar alır ve yaklaşık 2,5 sn hareket edemez. Kapana vurarak kırabilirsin. Kurulan kapanlar 5 dk sonra kaybolur."
+   ]
+  }
+ ],
+ "sections": {
+  "sistem": [
+   {
+    "title": "Kanlı Ay nedir?",
+    "lines": [
+     "Her 10 günde bir (Gün 10, 20, 30...) akşam saat 20:00'de başlayan 10 dakikalık zombi baskını.",
+     "Zombiler her oyuncunun etrafında doğar, evlerin duvarlarını kırarak sana gelir. Baskını sağ bitirirsen ödül kazanırsın."
+    ]
+   },
+   {
+    "title": "Takvim",
+    "lines": [
+     "Her sabah sohbete \"Kanlı Ay'a X gün kaldı\" yazılır.",
+     "Baskından 1 gün önce (Gün 9, 19, 29...) sabah uyarı gelir. 2 dakika sonra Nether ve End'deki herkes Overworld'de 0 100 0 noktasına ışınlanır, baskın bitene kadar diğer boyutlar kapalıdır.",
+     "Baskın günü 18:00'de \"Gün batıyor\" uyarısı çıkar.",
+     "20:00'de boru sesiyle Kanlı Ay başlar: kırmızı boss bar, yağmur, atmosfer sesleri.",
+     "Baskın 10 dakika sürer (oyun saatiyle 20:00 - 08:00).",
+     "Uyuyarak kaçamazsın: baskın gecesini yatakta atlarsan saat tekrar 20:00'ye sarılır."
+    ]
+   },
+   {
+    "title": "Baskın nasıl işler?",
+    "lines": [
+     "Dalga: her 15 saniyede bir her oyuncunun 18-30 blok çevresinde yeni bir zombi grubu doğar. Yer altındaysan da bulurlar, kendi yüksekliğinde de doğarlar.",
+     "Aşama: baskın her 2 dakikada bir güçlenir (toplam 5 aşama; oyuncular bunlara 1.-5. dalga der). Aşama atlayınca ekranda \"BASKIN GÜÇLENDİ!\" çıkar, zombiler hem güçlü hem kalabalık olur, yeni türler açılır.",
+     "Zombi sayısı oyuncu başınadır. Bir oyuncunun yanında aynı anda en fazla 125 baskın zombisi bulunur.",
+     "Baskın gücü gün gün artar: ilk baskın (Gün 10) temel güçtedir, sonraki her baskında can +%35, hasar +%15, hız +%3 (en fazla 15 seviye). Baskın içinde de her aşamada can +%15, hasar +%8, hız +%2 artar."
+    ]
+   },
+   {
+    "title": "Duvar kırma",
+    "lines": [
+     "Uçanlar hariç tüm zombiler, 32 blok içindeki oyuncuya giden yoldaki blokları kırar.",
+     "Normal bloklar 1,5 sn, kazma ile kırılan bloklar (taş, kırık taş...) 4 sn, obsidyen / ağlayan obsidyen / netherite blok / antik kalıntı / yeniden doğma çapası 10 sn sürer.",
+     "Kırılmayanlar: bedrock gibi dayanıklı bloklar, güçlendirilmiş deepslate, spawner, kasa (vault), portal çerçeveleri."
+    ]
+   },
+   {
+    "title": "Kan ve atmosfer",
+    "lines": [
+     "Zombiler öldüğünde kol, bacak, kafa ve et parçalarına ayrılır, yer kanla boyanır. Hasar alınca ekranın kızarır.",
+     "Baskın bitince kan lekeleri ve yerdeki parçalar temizlenir."
+    ]
+   },
+   {
+    "title": "Hayatta kalma ipuçları",
+    "lines": [
+     "Patlayıcıya yaklaşmadan uzaktan vur. Fitili yandıktan sonra 3,5 sn içinde öldürürsen patlamaz.",
+     "Kapanları (Tuzakçı) görünce vurarak kır. İçine girersen 2,5 sn hareket edemezsin.",
+     "Tank, sandık ve fırınları hedef alır. Onları oyalamak için kullanabilirsin, ama değerli eşyalarını sandıkta bırakma.",
+     "Kusmukçunun asit gölünün içinde durma, 0,5 saniyede bir hasar yersin.",
+     "Yüksek yapı Tırmanıcı, Hayalet ve uçanlara karşı korumaz; çatıyı da savun."
+    ]
+   }
+  ],
+  "odul": [
+   {
+    "title": "Baskın bitince",
+    "lines": [
+     "Baskını sağ bitiren herkes 10 seviye tecrübe (XP) kazanır.",
+     "Kalan zombiler ganimetsiz silinir, kan ve uzuvlar temizlenir, diğer boyutlar tekrar açılır."
+    ]
+   },
+   {
+    "title": "Ganimet Sandığı",
+    "lines": [
+     "Baskın zombileri öldürünce %5 ihtimalle Ganimet Sandığı (kağıt görünümlü) düşürür. Tank'ta bu şans %50.",
+     "Sağ tıklayınca açılır ve rastgele 2-9 eşya verir: ekmek, pişmiş et, patates, elma, altın havuç, demir külçe, kömür, altın parçası, lapis, zümrüt, kütük, kırık taş, taş tuğla, kitaplık, kitap ve büyülü kitaplar.",
+     "Normal zombi eşyaları da düşer; ganimet bunlara ek olarak gelir."
+    ]
+   },
+   {
+    "title": "Not",
+    "lines": [
+     "Bu rehber datapack'in varsayılan ayarlarını gösterir. Sunucuda ayarlar elle değiştirildiyse (scoreboard) gerçek değerler farklı olabilir."
+    ]
+   }
+  ]
+ }
+}
