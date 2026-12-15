@@ -401,12 +401,6 @@
       "sha256": "27238372c4f1eb0d0d7a21bf9fabe2dfc829e6e295394133ab1d123b0002d81c"
     },
     {
-      "path": "mods/EnhancedCats-NeoForge-26.3-1.2.1.jar",
-      "url": "https://raw.githubusercontent.com/emrepvpyedek1-bit/Emoqqe/main/content/mods/EnhancedCats-NeoForge-26.3-1.2.1.jar",
-      "size": 1488374,
-      "sha256": "13717bb7a4d2538e05ad0e11850bcb68f49fc4a3977c27c4067c9131cf64068b"
-    },
-    {
       "path": "mods/entity_model_features-3.3.16-26.3-neoforge.jar",
       "url": "https://raw.githubusercontent.com/emrepvpyedek1-bit/Emoqqe/main/content/mods/entity_model_features-3.3.16-26.3-neoforge.jar",
       "size": 686208,
