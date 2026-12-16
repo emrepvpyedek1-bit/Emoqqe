@@ -311,6 +311,12 @@
       "sha256": "8707fc31665784c32a2c8ad8e6f3e11db9759321d30537da668abed6307f1899"
     },
     {
+      "path": "mods/DistantHorizons-3.4.1-26.3-fabric-neoforge.jar",
+      "url": "https://raw.githubusercontent.com/emrepvpyedek1-bit/Emoqqe/main/content/mods/DistantHorizons-3.4.1-26.3-fabric-neoforge.jar",
+      "size": 29704393,
+      "sha256": "d53d355248431f5cf41233bb3b4cd955d3dd114d0f5ee39d5f9d16d50d2d225f"
+    },
+    {
       "path": "mods/DoAnotherBarrelRoll-3.8.2-26.3.jar",
       "url": "https://raw.githubusercontent.com/emrepvpyedek1-bit/Emoqqe/main/content/mods/DoAnotherBarrelRoll-3.8.2-26.3.jar",
       "size": 435850,
